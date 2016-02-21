@@ -3,3 +3,4 @@ The map will be based on four corridors and a central room, and the end of the c
 ___
 ![](https://pbs.twimg.com/media/CbunzPYXIAAqUpm.jpg)
 ___
+Go [Home](Home).
