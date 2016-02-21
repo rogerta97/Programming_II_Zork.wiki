@@ -9,3 +9,4 @@ The NPC’s will be the enemies, that are 5, one for each element and a final on
 combat mechanics are simple: he will attack you after every of your attacks. His hp will be 
 generated randomly, and the damage too.
 ___
+Go [Home](Home).
