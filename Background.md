@@ -8,3 +8,4 @@ When you have them 4 different objects you will put them into some secret place 
 order to teleport to the final room and tying to win the final elementary. So you will have 
 some hp points that you can increment when beating each of the previous enemies, or maybe finding objects during the game, the damage you make will depend on the objects you picked up too.
 ___
+Go [Home](Home).
